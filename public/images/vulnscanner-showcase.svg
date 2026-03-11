@@ -1,0 +1,41 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#031A2D"/>
+      <stop offset="0.55" stop-color="#08283D"/>
+      <stop offset="1" stop-color="#051424"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(884 254) rotate(135) scale(420 220)">
+      <stop stop-color="#1EE3CF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1EE3CF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="672" rx="24" stroke="#123B53" stroke-opacity="0.8"/>
+  <ellipse cx="884" cy="254" rx="420" ry="220" fill="url(#glow)"/>
+
+  <text x="72" y="88" fill="#C7F9FF" font-family="Arial, sans-serif" font-size="24" font-weight="700">VulnScanner</text>
+  <text x="250" y="88" fill="#93AFC0" font-family="Arial, sans-serif" font-size="18">v1.0</text>
+
+  <rect x="88" y="120" width="1024" height="520" rx="26" fill="#0B2337" fill-opacity="0.7" stroke="#16445C"/>
+  <rect x="146" y="170" width="88" height="88" rx="22" fill="#12344A" stroke="#2DE2D0" stroke-opacity="0.4"/>
+  <text x="262" y="238" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="72" font-weight="700">Vulnerability</text>
+  <text x="790" y="238" fill="#28E3D2" font-family="Arial, sans-serif" font-size="72" font-weight="700">VulnScanner</text>
+  <text x="270" y="302" fill="#A9BBC8" font-family="Arial, sans-serif" font-size="24">Real-time network reconnaissance with CVE correlation and risk intelligence.</text>
+  <text x="356" y="348" fill="#7C93A6" font-family="Courier New, monospace" font-size="16">Offensive-grade visibility. Defensive-grade decision speed.</text>
+
+  <rect x="148" y="408" width="636" height="86" rx="18" fill="#04111E" stroke="#0F3448"/>
+  <text x="186" y="460" fill="#657C90" font-family="Arial, sans-serif" font-size="18">Enter IPv4, domain, or URL</text>
+  <rect x="806" y="408" width="246" height="86" rx="18" fill="#1B97A5"/>
+  <text x="854" y="460" fill="#04111E" font-family="Arial, sans-serif" font-size="26" font-weight="700">Launch Deep Scan</text>
+
+  <rect x="148" y="546" width="262" height="68" rx="14" fill="#0D1E31" stroke="#19445D"/>
+  <rect x="434" y="546" width="262" height="68" rx="14" fill="#0D1E31" stroke="#19445D"/>
+  <rect x="720" y="546" width="332" height="68" rx="14" fill="#0D1E31" stroke="#19445D"/>
+  <text x="170" y="572" fill="#7F97AA" font-family="Courier New, monospace" font-size="14">PORTS SCANNED</text>
+  <text x="170" y="600" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="28" font-weight="700">65,535</text>
+  <text x="456" y="572" fill="#7F97AA" font-family="Courier New, monospace" font-size="14">CVES CHECKED</text>
+  <text x="456" y="600" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="28" font-weight="700">212K+</text>
+  <text x="742" y="572" fill="#7F97AA" font-family="Courier New, monospace" font-size="14">RISK ENGINE</text>
+  <text x="742" y="600" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="28" font-weight="700">ACTIVE</text>
+</svg>

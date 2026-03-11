@@ -1,0 +1,43 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="28" fill="#101114"/>
+  <rect x="24" y="24" width="1152" height="672" rx="24" fill="#EDE9E4"/>
+  <text x="72" y="92" fill="#18181B" font-family="Arial, sans-serif" font-size="34" font-weight="700">Jewellery Shop Project</text>
+  <text x="72" y="126" fill="#6B7280" font-family="Arial, sans-serif" font-size="18">Login/Register flow, cart + order pages, and guest homepage</text>
+
+  <rect x="72" y="166" width="500" height="220" rx="18" fill="#F6F3EE" stroke="#D6D3D1"/>
+  <text x="92" y="204" fill="#111827" font-family="Arial, sans-serif" font-size="22" font-weight="700">Login &amp; Register</text>
+  <rect x="100" y="232" width="200" height="120" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="144" y="258" fill="#4B5563" font-family="Arial, sans-serif" font-size="16" font-weight="700">LOGIN NOW</text>
+  <rect x="116" y="272" width="168" height="14" rx="7" fill="#F3F4F6"/>
+  <rect x="116" y="296" width="168" height="14" rx="7" fill="#F3F4F6"/>
+  <rect x="116" y="320" width="168" height="20" rx="10" fill="#F6C6D3"/>
+  <rect x="340" y="232" width="200" height="136" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="380" y="258" fill="#4B5563" font-family="Arial, sans-serif" font-size="16" font-weight="700">REGISTER</text>
+  <rect x="356" y="272" width="168" height="14" rx="7" fill="#F3F4F6"/>
+  <rect x="356" y="296" width="168" height="14" rx="7" fill="#F3F4F6"/>
+  <rect x="356" y="320" width="168" height="14" rx="7" fill="#F3F4F6"/>
+  <rect x="356" y="344" width="168" height="14" rx="7" fill="#F3F4F6"/>
+
+  <rect x="624" y="166" width="504" height="220" rx="18" fill="#F6F3EE" stroke="#D6D3D1"/>
+  <text x="644" y="204" fill="#111827" font-family="Arial, sans-serif" font-size="22" font-weight="700">Cart &amp; Orders</text>
+  <rect x="652" y="230" width="448" height="34" rx="10" fill="#2D2B2A"/>
+  <text x="668" y="252" fill="#F5F5F4" font-family="Georgia, serif" font-size="18" font-weight="700">Unique Jewelry</text>
+  <rect x="652" y="280" width="264" height="84" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="666" y="294" width="236" height="12" rx="6" fill="#CDAA6D"/>
+  <rect x="666" y="316" width="236" height="10" rx="5" fill="#F3F4F6"/>
+  <rect x="666" y="336" width="236" height="10" rx="5" fill="#F3F4F6"/>
+  <rect x="934" y="280" width="166" height="84" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="948" y="294" width="138" height="12" rx="6" fill="#CDAA6D"/>
+  <rect x="948" y="316" width="138" height="10" rx="5" fill="#F3F4F6"/>
+  <rect x="948" y="336" width="138" height="10" rx="5" fill="#F3F4F6"/>
+
+  <rect x="72" y="420" width="1056" height="228" rx="18" fill="#F6F3EE" stroke="#D6D3D1"/>
+  <text x="92" y="458" fill="#111827" font-family="Arial, sans-serif" font-size="22" font-weight="700">Guest Homepage</text>
+  <rect x="108" y="486" width="984" height="44" rx="10" fill="#2D2B2A"/>
+  <text x="132" y="515" fill="#F5F5F4" font-family="Georgia, serif" font-size="22" font-weight="700">Unique Jewellary</text>
+  <rect x="188" y="548" width="824" height="72" rx="18" fill="#0F1115"/>
+  <ellipse cx="744" cy="584" rx="180" ry="30" fill="#B88642" opacity="0.55"/>
+  <circle cx="856" cy="584" r="18" fill="#A02145"/>
+  <circle cx="896" cy="596" r="14" fill="#F3E6C9"/>
+  <rect x="232" y="642" width="736" height="2" fill="#D6D3D1"/>
+</svg>
